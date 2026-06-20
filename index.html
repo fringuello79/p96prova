@@ -45,6 +45,12 @@
                     <span id="display-date-full"></span>
                     <button id="next-day-button">Giorno Succ. &gt;</button>
                 </div>
+                <div class="date-jump">
+                    <label for="date-jump-select">🔎 Cerca un giorno con voli:</label>
+                    <select id="date-jump-select">
+                        <option value="">— Seleziona una data —</option>
+                    </select>
+                </div>
                 <p>Alba: <span id="sunrise-time">Caricamento...</span> | Tramonto: <span id="sunset-time">Caricamento...</span></p>
                 <p>Meteo: <span id="weather-info">Caricamento...</span></p>
                 <p>Density Altitude stimata: <span id="density-altitude">Caricamento...</span> ft</p>
@@ -168,6 +174,14 @@
                         </div>
                     </div>
                 </div>
+            </div>
+        </div>
+        <!-- Member Flights Dialog -->
+        <div id="member-flights-dialog" class="modal" style="display: none;">
+            <div class="modal-content">
+                <span class="close-button">&times;</span>
+                <h3>Voli di <span id="member-flights-name"></span></h3>
+                <div id="member-flights-content"></div>
             </div>
         </div>
     </div>
